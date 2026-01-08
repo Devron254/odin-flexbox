@@ -1,0 +1,171 @@
+@import url('https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;700;900&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: 0;
+}
+
+body {
+    font-family: 'Roboto', sans-serif;
+    line-height: 1.5;
+}
+
+:root {
+  --dark-bg: #1F2937;
+  --hero-main: #F9FAF8;
+  --hero-secondary: #E5E7EB;
+  --button-blue: #3882F6;
+  --quote-bg: #E5E7EB;
+}
+
+header {
+  background-color: var(--dark-bg);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+   padding: 16px 120px;
+}
+
+header ul {
+  list-style: none;
+  display: flex;
+  gap: 24px;
+  margin: 0;
+  padding: 0;
+}
+
+
+header h4 {
+  font-size: 24px;
+  color: var(--hero-main);
+}
+
+header a {
+  font-size: 18px;
+  color: var(--hero-secondary);
+}
+
+.hero-text h1 {
+  font-size: 48px;
+  font-weight: 900;
+  color: var(--hero-main);
+}
+
+.hero-text p {
+  font-size: 18px;
+  color: var(--hero-secondary);
+}
+
+button {
+  background-color: var(--button-blue);
+  color: white;
+  border: none;
+  padding: 8px 24px;
+  border-radius: 6px;
+  font-weight: 700;
+}
+
+.info h2 {
+  font-size: 36px;
+  font-weight: 900;
+  color: var(--dark-bg);
+  text-align: center;
+}
+
+.quote {
+  background-color: var(--quote-bg);
+  padding: 80px;
+}
+
+.quote p {
+  font-size: 36px;
+  font-weight: 300;
+  color: var(--dark-bg);
+  font-style: italic;
+}
+
+.info {
+  padding: 60px 120px;
+}
+
+.info-container {
+  display: flex;
+  justify-content: center;
+  gap: 40px;
+  margin-top: 40px;
+}
+
+.info-box {
+  width: 160px;
+  text-align: center;
+}
+
+.info-box img {
+  width: 160px;
+  height: 160px;
+  border: 4px solid var(--button-blue);
+  border-radius: 12px;
+  margin-bottom: 8px;
+}
+
+.info-box p {
+  font-size: 14px;
+  color: var(--dark-bg);
+}
+
+.quote {
+  background-color: var(--quote-bg);
+  padding: 100px 200px;
+}
+
+.quote p {
+  font-size: 36px;
+  font-weight: 300;
+  font-style: italic;
+}
+
+.quote strong {
+  display: block;
+  text-align: right;
+  margin-top: 16px;
+  font-size: 18px;
+}
+
+.cta {
+  padding: 80px 120px;
+}
+
+.cta {
+  background-color: var(--button-blue);
+  color: white;
+  border-radius: 8px;
+
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.cta button {
+  border: 2px solid white;
+  background-color: transparent;
+}
+
+.cta h3 {
+  font-size: 24px;
+  margin-bottom: 4px;
+}
+
+.cta p {
+  font-size: 16px;
+  color: #e5e7eb;
+}
+
+footer {
+  background-color: var(--dark-bg);
+  color: var(--hero-secondary);
+  text-align: center;
+  padding: 24px;
+  font-size: 14px;
+}
+
